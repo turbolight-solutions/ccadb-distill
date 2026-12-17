@@ -1,0 +1,9 @@
+{
+  "url": "https://ccadb.my.salesforce-sites.com/ccadb/Report?Name=MicrosoftIPSecurityIKEIntermediateCSV",
+  "method": "GET",
+  "fetched_at": "2026-12-07T06:23:41Z",
+  "status": 200,
+  "content_type": "text/csv; charset=UTF-8",
+  "size": 2823,
+  "sha256": "800aa20dce32eff76448d9cc380b5ef65615ed1bbd60ccb9600cdd243a83b804"
+}

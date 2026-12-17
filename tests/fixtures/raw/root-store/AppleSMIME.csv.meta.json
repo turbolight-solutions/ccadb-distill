@@ -1,0 +1,9 @@
+{
+  "url": "https://ccadb.my.salesforce-sites.com/ccadb/Report?Name=AppleSMIMECSV",
+  "method": "GET",
+  "fetched_at": "2026-12-07T06:23:41Z",
+  "status": 200,
+  "content_type": "text/csv; charset=UTF-8",
+  "size": 6252,
+  "sha256": "53ebd44972dee398cdea355ac5d9c93c6dce50cec829d779059e1d062fcae43e"
+}

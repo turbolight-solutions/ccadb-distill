@@ -1,0 +1,81 @@
+name: publish
+on:
+  schedule:
+    - cron: '23 6 * * *'   # daily, off the hour to avoid the top-of-hour queue
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Check out published data
+        run: |
+          if git fetch --depth=1 origin data:data; then
+            git worktree add published data
+          else
+            echo "No data branch yet; starting one"
+            git worktree add --orphan -b data published
+          fi
+
+      - uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+      - run: cargo build --release --locked
+
+      - name: Fetch, build and validate
+        run: |
+          ./target/release/ccadb-distill run \
+            --raw-dir raw --out out --previous published \
+            --api daily --records v5 \
+            --user-agent "ccadb-distill (+https://github.com/${GITHUB_REPOSITORY})"
+
+      - name: Determinism gate
+        run: |
+          ./target/release/ccadb-distill build --raw-dir raw --out out-rebuild --previous published
+          diff -r out out-rebuild
+
+      - name: Commit to data branch if the CSV changed
+        id: commit
+        working-directory: published
+        run: |
+          rsync -a --delete --exclude .git --exclude RELEASE_NOTES.md --exclude build-report.json ../out/ ./
+          git add -A
+          # README.md changes every run (fetch times), so only the CSV decides
+          if git diff --cached --quiet -- ccadb-distill.csv; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "data: $(date -u +%F)"
+          git push origin HEAD:data
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Create release
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          base="data-$(date -u +%Y%m%d)"
+          tag="$base"; n=2
+          while gh release view "$tag" >/dev/null 2>&1; do tag="$base-$n"; n=$((n + 1)); done
+          gzip -k -9 out/ccadb-distill.csv
+          tar -czf raw-sources.tar.gz raw
+          gh release create "$tag" out/ccadb-distill.csv out/ccadb-distill.csv.gz out/README.md out/LICENSE raw-sources.tar.gz \
+            --target data --title "CCADB data $(date -u +%F)" --notes-file out/RELEASE_NOTES.md
+
+      - name: Keep raw downloads for debugging
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: raw-${{ github.run_id }}
+          path: raw
+          retention-days: 14

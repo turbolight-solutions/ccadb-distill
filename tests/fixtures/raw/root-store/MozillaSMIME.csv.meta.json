@@ -1,0 +1,9 @@
+{
+  "url": "https://ccadb.my.salesforce-sites.com/ccadb/Report?Name=MozillaSMIMECSV",
+  "method": "GET",
+  "fetched_at": "2026-12-07T06:23:41Z",
+  "status": 200,
+  "content_type": "text/csv; charset=UTF-8",
+  "size": 2554,
+  "sha256": "5f4e059a95bb306f0fff22c610cf3a80275deac8813c373aa8ee99ce4540f56a"
+}

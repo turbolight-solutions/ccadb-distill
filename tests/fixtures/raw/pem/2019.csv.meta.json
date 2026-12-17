@@ -1,0 +1,9 @@
+{
+  "url": "https://ccadb.my.salesforce-sites.com/ccadb/AllCertificatePEMsCSVFormat?NotBeforeYear=2019",
+  "method": "GET",
+  "fetched_at": "2026-12-07T06:23:41Z",
+  "status": 200,
+  "content_type": "text/csv; charset=UTF-8",
+  "size": 4593,
+  "sha256": "742fda420f2ee3c3e643525402c7fc841d776b9f993f61edae5ef6cacef844d8"
+}

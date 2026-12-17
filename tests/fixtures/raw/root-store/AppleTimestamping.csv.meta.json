@@ -1,0 +1,9 @@
+{
+  "url": "https://ccadb.my.salesforce-sites.com/ccadb/Report?Name=AppleTimestampingCSV",
+  "method": "GET",
+  "fetched_at": "2026-12-07T06:23:41Z",
+  "status": 200,
+  "content_type": "text/csv; charset=UTF-8",
+  "size": 2508,
+  "sha256": "0bfade01401e1cc762aa64dfeae7cd02e2a9649179f1e66deccd0ebbd6a4d6d2"
+}

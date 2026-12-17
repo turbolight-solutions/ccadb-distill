@@ -1,0 +1,32 @@
+{
+ "Status": "Success",
+ "Message": "",
+ "Meta": {
+  "Date/Time": "2026-12-07T06:23:41Z",
+  "Pagination": {
+   "TotalRecords": 0,
+   "TotalPages": 1,
+   "MaxPageSize": 5,
+   "CurrentPageSize": 0,
+   "CurrentPageNumber": 1,
+   "NextPageNumber": 0
+  }
+ },
+ "Filters": {
+  "NotBeforeYear": null,
+  "NotBeforeDecade": 2000,
+  "PageNumber": 1,
+  "RequestedFieldSets": [
+   "AdditionalCertificateData",
+   "TrustInformation",
+   "PertainingToCertificatesIssued",
+   "AuditorInformation",
+   "AuditInformation",
+   "PolicyAndDocumentation",
+   "NonAuditDocumentInformation",
+   "TestWebsites",
+   "Capabilities"
+  ]
+ },
+ "Data": []
+}

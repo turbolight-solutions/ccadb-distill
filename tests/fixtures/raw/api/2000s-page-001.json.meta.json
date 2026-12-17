@@ -1,0 +1,10 @@
+{
+  "url": "https://ccadb.my.site.com/services/apexrest/v1/allcertificaterecords",
+  "method": "POST",
+  "request_body": "{\"FieldSets\":[\"AdditionalCertificateData\",\"TrustInformation\",\"PertainingToCertificatesIssued\",\"AuditorInformation\",\"AuditInformation\",\"PolicyAndDocumentation\",\"NonAuditDocumentInformation\",\"TestWebsites\",\"Capabilities\"],\"Filters\":{\"NotBeforeDecade\":2000,\"PageNumber\":1}}",
+  "fetched_at": "2026-12-07T06:23:41Z",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "size": 627,
+  "sha256": "7397f0ab5000aa7a3decc3e152cf6a5e7399233859c3119a5efa3ff8d59796df"
+}

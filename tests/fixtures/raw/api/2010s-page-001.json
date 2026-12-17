@@ -1,0 +1,640 @@
+{
+ "Status": "Success",
+ "Message": "",
+ "Meta": {
+  "Date/Time": "2026-12-07T06:23:41Z",
+  "Pagination": {
+   "TotalRecords": 9,
+   "TotalPages": 2,
+   "MaxPageSize": 5,
+   "CurrentPageSize": 5,
+   "CurrentPageNumber": 1,
+   "NextPageNumber": 2
+  }
+ },
+ "Filters": {
+  "NotBeforeYear": null,
+  "NotBeforeDecade": 2010,
+  "PageNumber": 1,
+  "RequestedFieldSets": [
+   "AdditionalCertificateData",
+   "TrustInformation",
+   "PertainingToCertificatesIssued",
+   "AuditorInformation",
+   "AuditInformation",
+   "PolicyAndDocumentation",
+   "NonAuditDocumentInformation",
+   "TestWebsites",
+   "Capabilities"
+  ]
+ },
+ "Data": [
+  {
+   "CertificateInformation": {
+    "CAOwner": "Actalis",
+    "CertificateName": "Actalis Authentication Root CA",
+    "CertificateRecordType": "Root Certificate",
+    "ParentCertificateName": "Actalis",
+    "SubordinateCAOwner": "",
+    "CCADBUniqueID": "A000073",
+    "ParentCCADBUniqueID": "A000001",
+    "Country": "Italy"
+   },
+   "RootStoreStatus": {
+    "AppleStatus": "Included",
+    "ChromeStatus": "Included",
+    "MicrosoftStatus": "Included",
+    "MozillaStatus": "Included",
+    "StatusOfRootCert": "Apple: Included; Google Chrome: Included; Microsoft: Included; Mozilla: Included"
+   },
+   "RevocationInformation": {
+    "RevocationStatus": ""
+   },
+   "CertificateData": {
+    "SHA256Fingerprint": "55926084EC963A64B96E2ABE01CE0BA86A64FBFEBCC7AAB5AFC155B37FD76066",
+    "ParentSHA256Fingerprint": "",
+    "ValidFrom": "2011-09-22",
+    "ValidTo": "2030-09-22",
+    "AuthorityKeyIdentifier": "UtiIOsifeGbtifN7OHCUyQICNtA=",
+    "SubjectKeyIdentifier": "UtiIOsifeGbtifN7OHCUyQICNtA=",
+    "TechnicallyConstrained": false
+   },
+   "AdditionalCertificateData": {
+    "TrustBitsForRootCert": "Server Authentication;Client Authentication;Code Signing;Secure Email;Time Stamping",
+    "EVOIDsForRootCert": "1.3.159.1.17.1; 2.23.140.1.1",
+    "DerivedTrustBits": ""
+   },
+   "TrustInformation": {
+    "AppleEVEnabled": true,
+    "ExtendedValidationcppOIDs": "1.3.159.1.17.1",
+    "MicrosoftEVSSLEnabled": true,
+    "GoogleChromeEVEnabled": true,
+    "EVSSLCapable": false
+   },
+   "PertainingToCertificatesIssued": {
+    "JSONArrayOfAllFullCRLURLs": "[\"http://crl05.actalis.it/Repository/AUTH-ROOT/getLastCRL\"]",
+    "JSONArrayOfPartitionedCRLs": "",
+    "DVACMEDirectoryURLs": "",
+    "OVACMEDirectoryURLs": "",
+    "EVACMEDirectoryURLs": "",
+    "IVACMEDirectoryURLs": ""
+   },
+   "AuditorInformation": {
+    "AuditFirm": "TayllorCox PCEB",
+    "AuditFirmLocation": "Czech Republic"
+   },
+   "AuditInformation": {
+    "AuditSameAsParent": false,
+    "StandardAudit": "https://pceb.tayllorcox.cz/files/2026_Actalis_AAL_Standard_Audit_v2_signedTS.pdf",
+    "StandardAuditType": "ETSI EN 319 411",
+    "StandardAuditStatementDate": "2026-04-02",
+    "StandardAuditPeriodStartDate": "2025-06-07",
+    "StandardAuditPeriodEndDate": "2026-03-31",
+    "NetSecAudit": "",
+    "NetSecAuditType": "",
+    "NetSecAuditStatementDate": null,
+    "NetSecAuditPeriodStartDate": null,
+    "NetSecAuditPeriodEndDate": null,
+    "TLSBRAudit": "https://pceb.tayllorcox.cz/files/2026_Actalis_AAL_TLS-BR_Audit_v2_signedTS.pdf",
+    "TLSBRAuditType": "ETSI EN 319 411",
+    "TLSBRAuditStatementDate": "2026-04-02",
+    "TLSBRAuditPeriodStartDate": "2025-06-07",
+    "TLSBRAuditPeriodEndDate": "2026-03-31",
+    "TLSEVGAudit": "https://pceb.tayllorcox.cz/files/2026_Actalis_AAL_TLS-EV_Audit_v2_signedTS.pdf",
+    "TLSEVGAuditType": "ETSI EN 319 411",
+    "TLSEVGAuditStatementDate": "2026-04-02",
+    "TLSEVGAuditPeriodStartDate": "2025-06-07",
+    "TLSEVGAuditPeriodEndDate": "2026-03-31",
+    "CodeSigningAudit": "https://pceb.tayllorcox.cz/files/2026_Actalis_AAL_CS-BR_Audit_v2_signedTS.pdf",
+    "CodeSigningAuditType": "ETSI EN 319 411",
+    "CodeSigningAuditStatementDate": "2026-04-02",
+    "CodeSigningAuditPeriodStartDate": "2025-06-07",
+    "CodeSigningAuditPeriodEndDate": "2026-03-31",
+    "SMIMEAudit": "https://pceb.tayllorcox.cz/files/2026_Actalis_AAL_SMIME-BR_Audit_v2_signedTS.pdf",
+    "SMIMEAuditType": "ETSI EN 319 411",
+    "SMIMEAuditStatementDate": "2026-04-02",
+    "SMIMEAuditPeriodStartDate": "2025-06-07",
+    "SMIMEAuditPeriodEndDate": "2026-03-31",
+    "VMCAudit": "",
+    "VMCAuditType": "",
+    "VMCAuditStatementDate": null,
+    "VMCAuditPeriodStartDate": null,
+    "VMCAuditPeriodEndDate": null
+   },
+   "PolicyAndDocumentation": {
+    "PolicyDocumentation": "https://www.actalis.it/products/ssl-certificate.aspx",
+    "CADocumentRepository": "https://www.actalis.it/products/ssl-certificate.aspx",
+    "CPSameAsParent": false,
+    "CPSSameAsParent": false,
+    "CPCPSSameAsParent": false,
+    "MDAsciiDocCPCPSSameAsParent": false
+   },
+   "NonAuditDocumentInformation": [
+    {
+     "DocumentLink": "https://github.com/Actalis-CA/CP-CPS/blob/main/CPS/TLS_CP_CPS_v6.1.md",
+     "DocumentType": "MD/AsciiDoc CP/CPS",
+     "DocumentEffectiveDate": "2026-11-09"
+    },
+    {
+     "DocumentLink": "https://www.actalis.com/cps-for-tsl-server-certificates",
+     "DocumentType": "CP/CPS",
+     "DocumentEffectiveDate": "2026-11-09"
+    },
+    {
+     "DocumentLink": "https://github.com/Actalis-CA/CP-CPS/raw/refs/heads/main/CPS/CodeSigning_CP_CPS_v1.0.md",
+     "DocumentType": "MD/AsciiDoc CP/CPS",
+     "DocumentEffectiveDate": "2026-06-22"
+    },
+    {
+     "DocumentLink": "https://www.actalis.com/cp-cps-code-signing-certificates",
+     "DocumentType": "CP/CPS",
+     "DocumentEffectiveDate": "2026-06-22"
+    },
+    {
+     "DocumentLink": "https://github.com/Actalis-CA/CP-CPS/raw/refs/heads/main/CPS/SMIME_CP_CPS_v1.0.md",
+     "DocumentType": "MD/AsciiDoc CP/CPS",
+     "DocumentEffectiveDate": "2026-06-19"
+    },
+    {
+     "DocumentLink": "https://www.actalis.com/cp-cps-smime-certificates",
+     "DocumentType": "CP/CPS",
+     "DocumentEffectiveDate": "2026-06-19"
+    },
+    {
+     "DocumentLink": "https://www.actalis.com/cps-for-tsl-server-certificates",
+     "DocumentType": "CP/CPS",
+     "DocumentEffectiveDate": "2026-05-29"
+    }
+   ],
+   "TestWebsites": {
+    "Valid": "https://ssltest-active.actalis.it/",
+    "Expired": "https://ssltest-expired.actalis.it/",
+    "Revoked": "https://ssltest-revoked.actalis.it/"
+   },
+   "Capabilities": {
+    "TLSCapable": true,
+    "TLSEVCapable": true,
+    "CodeSigningCapable": true,
+    "SMIMECapable": true
+   }
+  },
+  {
+   "CertificateInformation": {
+    "CAOwner": "Actalis",
+    "CertificateName": "Actalis Authentication CA G2",
+    "CertificateRecordType": "Intermediate Certificate",
+    "ParentCertificateName": "Actalis Authentication Root CA",
+    "SubordinateCAOwner": "",
+    "CCADBUniqueID": "A003869",
+    "ParentCCADBUniqueID": "A000073",
+    "Country": "Italy"
+   },
+   "RootStoreStatus": {
+    "AppleStatus": "Not Trusted",
+    "ChromeStatus": "Not Trusted",
+    "MicrosoftStatus": "Not Trusted",
+    "MozillaStatus": "Not Trusted",
+    "StatusOfRootCert": "Apple: Included; Google Chrome: Included; Microsoft: Included; Mozilla: Included"
+   },
+   "RevocationInformation": {
+    "RevocationStatus": "Revoked"
+   },
+   "CertificateData": {
+    "SHA256Fingerprint": "92D76D3216B54FE8B251C1216A5DA4B7C788D88E83663A0792D69EF34680F776",
+    "ParentSHA256Fingerprint": "55926084EC963A64B96E2ABE01CE0BA86A64FBFEBCC7AAB5AFC155B37FD76066",
+    "ValidFrom": "2011-09-27",
+    "ValidTo": "2023-09-27",
+    "AuthorityKeyIdentifier": "UtiIOsifeGbtifN7OHCUyQICNtA=",
+    "SubjectKeyIdentifier": "3USKQLfu9MsMvdNdpwAo4PMxRqk=",
+    "TechnicallyConstrained": false
+   },
+   "AdditionalCertificateData": {
+    "TrustBitsForRootCert": "",
+    "EVOIDsForRootCert": "",
+    "DerivedTrustBits": ""
+   },
+   "TrustInformation": {
+    "AppleEVEnabled": false,
+    "ExtendedValidationcppOIDs": "",
+    "MicrosoftEVSSLEnabled": false,
+    "GoogleChromeEVEnabled": false,
+    "EVSSLCapable": false
+   },
+   "PertainingToCertificatesIssued": {
+    "JSONArrayOfAllFullCRLURLs": "",
+    "JSONArrayOfPartitionedCRLs": "",
+    "DVACMEDirectoryURLs": "",
+    "OVACMEDirectoryURLs": "",
+    "EVACMEDirectoryURLs": "",
+    "IVACMEDirectoryURLs": ""
+   },
+   "AuditorInformation": {
+    "AuditFirm": "",
+    "AuditFirmLocation": ""
+   },
+   "AuditInformation": {
+    "AuditSameAsParent": false,
+    "StandardAudit": "",
+    "StandardAuditType": "",
+    "StandardAuditStatementDate": null,
+    "StandardAuditPeriodStartDate": null,
+    "StandardAuditPeriodEndDate": null,
+    "NetSecAudit": "",
+    "NetSecAuditType": "",
+    "NetSecAuditStatementDate": null,
+    "NetSecAuditPeriodStartDate": null,
+    "NetSecAuditPeriodEndDate": null,
+    "TLSBRAudit": "",
+    "TLSBRAuditType": "",
+    "TLSBRAuditStatementDate": null,
+    "TLSBRAuditPeriodStartDate": null,
+    "TLSBRAuditPeriodEndDate": null,
+    "TLSEVGAudit": "",
+    "TLSEVGAuditType": "",
+    "TLSEVGAuditStatementDate": null,
+    "TLSEVGAuditPeriodStartDate": null,
+    "TLSEVGAuditPeriodEndDate": null,
+    "CodeSigningAudit": "",
+    "CodeSigningAuditType": "",
+    "CodeSigningAuditStatementDate": null,
+    "CodeSigningAuditPeriodStartDate": null,
+    "CodeSigningAuditPeriodEndDate": null,
+    "SMIMEAudit": "",
+    "SMIMEAuditType": "",
+    "SMIMEAuditStatementDate": null,
+    "SMIMEAuditPeriodStartDate": null,
+    "SMIMEAuditPeriodEndDate": null,
+    "VMCAudit": "",
+    "VMCAuditType": "",
+    "VMCAuditStatementDate": null,
+    "VMCAuditPeriodStartDate": null,
+    "VMCAuditPeriodEndDate": null
+   },
+   "PolicyAndDocumentation": {
+    "PolicyDocumentation": "",
+    "CADocumentRepository": "",
+    "CPSameAsParent": false,
+    "CPSSameAsParent": false,
+    "CPCPSSameAsParent": false,
+    "MDAsciiDocCPCPSSameAsParent": false
+   },
+   "NonAuditDocumentInformation": [],
+   "TestWebsites": {
+    "Valid": "",
+    "Expired": "",
+    "Revoked": ""
+   },
+   "Capabilities": {
+    "TLSCapable": false,
+    "TLSEVCapable": false,
+    "CodeSigningCapable": false,
+    "SMIMECapable": false
+   }
+  },
+  {
+   "CertificateInformation": {
+    "CAOwner": "Actalis",
+    "CertificateName": "Actalis Authentication CA G2",
+    "CertificateRecordType": "Intermediate Certificate",
+    "ParentCertificateName": "Actalis Authentication Root CA",
+    "SubordinateCAOwner": "",
+    "CCADBUniqueID": "A003870",
+    "ParentCCADBUniqueID": "A000073",
+    "Country": "Italy"
+   },
+   "RootStoreStatus": {
+    "AppleStatus": "Not Trusted",
+    "ChromeStatus": "Not Trusted",
+    "MicrosoftStatus": "Not Trusted",
+    "MozillaStatus": "Not Trusted",
+    "StatusOfRootCert": "Apple: Included; Google Chrome: Included; Microsoft: Included; Mozilla: Included"
+   },
+   "RevocationInformation": {
+    "RevocationStatus": "Revoked"
+   },
+   "CertificateData": {
+    "SHA256Fingerprint": "DAC7DA26662D6E3BE0423F8639623C6D5A3B3F3E09E38B44DACCD02972300D24",
+    "ParentSHA256Fingerprint": "55926084EC963A64B96E2ABE01CE0BA86A64FBFEBCC7AAB5AFC155B37FD76066",
+    "ValidFrom": "2013-10-17",
+    "ValidTo": "2023-10-17",
+    "AuthorityKeyIdentifier": "UtiIOsifeGbtifN7OHCUyQICNtA=",
+    "SubjectKeyIdentifier": "3USKQLfu9MsMvdNdpwAo4PMxRqk=",
+    "TechnicallyConstrained": false
+   },
+   "AdditionalCertificateData": {
+    "TrustBitsForRootCert": "",
+    "EVOIDsForRootCert": "",
+    "DerivedTrustBits": ""
+   },
+   "TrustInformation": {
+    "AppleEVEnabled": false,
+    "ExtendedValidationcppOIDs": "",
+    "MicrosoftEVSSLEnabled": false,
+    "GoogleChromeEVEnabled": false,
+    "EVSSLCapable": false
+   },
+   "PertainingToCertificatesIssued": {
+    "JSONArrayOfAllFullCRLURLs": "",
+    "JSONArrayOfPartitionedCRLs": "",
+    "DVACMEDirectoryURLs": "",
+    "OVACMEDirectoryURLs": "",
+    "EVACMEDirectoryURLs": "",
+    "IVACMEDirectoryURLs": ""
+   },
+   "AuditorInformation": {
+    "AuditFirm": "",
+    "AuditFirmLocation": ""
+   },
+   "AuditInformation": {
+    "AuditSameAsParent": false,
+    "StandardAudit": "",
+    "StandardAuditType": "",
+    "StandardAuditStatementDate": null,
+    "StandardAuditPeriodStartDate": null,
+    "StandardAuditPeriodEndDate": null,
+    "NetSecAudit": "",
+    "NetSecAuditType": "",
+    "NetSecAuditStatementDate": null,
+    "NetSecAuditPeriodStartDate": null,
+    "NetSecAuditPeriodEndDate": null,
+    "TLSBRAudit": "",
+    "TLSBRAuditType": "",
+    "TLSBRAuditStatementDate": null,
+    "TLSBRAuditPeriodStartDate": null,
+    "TLSBRAuditPeriodEndDate": null,
+    "TLSEVGAudit": "",
+    "TLSEVGAuditType": "",
+    "TLSEVGAuditStatementDate": null,
+    "TLSEVGAuditPeriodStartDate": null,
+    "TLSEVGAuditPeriodEndDate": null,
+    "CodeSigningAudit": "",
+    "CodeSigningAuditType": "",
+    "CodeSigningAuditStatementDate": null,
+    "CodeSigningAuditPeriodStartDate": null,
+    "CodeSigningAuditPeriodEndDate": null,
+    "SMIMEAudit": "",
+    "SMIMEAuditType": "",
+    "SMIMEAuditStatementDate": null,
+    "SMIMEAuditPeriodStartDate": null,
+    "SMIMEAuditPeriodEndDate": null,
+    "VMCAudit": "",
+    "VMCAuditType": "",
+    "VMCAuditStatementDate": null,
+    "VMCAuditPeriodStartDate": null,
+    "VMCAuditPeriodEndDate": null
+   },
+   "PolicyAndDocumentation": {
+    "PolicyDocumentation": "",
+    "CADocumentRepository": "",
+    "CPSameAsParent": false,
+    "CPSSameAsParent": false,
+    "CPCPSSameAsParent": false,
+    "MDAsciiDocCPCPSSameAsParent": false
+   },
+   "NonAuditDocumentInformation": [],
+   "TestWebsites": {
+    "Valid": "",
+    "Expired": "",
+    "Revoked": ""
+   },
+   "Capabilities": {
+    "TLSCapable": false,
+    "TLSEVCapable": false,
+    "CodeSigningCapable": false,
+    "SMIMECapable": false
+   }
+  },
+  {
+   "CertificateInformation": {
+    "CAOwner": "Amazon Trust Services",
+    "CertificateName": "Amazon Root CA 1",
+    "CertificateRecordType": "Root Certificate",
+    "ParentCertificateName": "Amazon Trust Services",
+    "SubordinateCAOwner": "",
+    "CCADBUniqueID": "A002375",
+    "ParentCCADBUniqueID": "A000300",
+    "Country": "United States of America"
+   },
+   "RootStoreStatus": {
+    "AppleStatus": "Included",
+    "ChromeStatus": "Included",
+    "MicrosoftStatus": "Included",
+    "MozillaStatus": "Included",
+    "StatusOfRootCert": "Apple: Included; Google Chrome: Included; Microsoft: Included; Mozilla: Included"
+   },
+   "RevocationInformation": {
+    "RevocationStatus": ""
+   },
+   "CertificateData": {
+    "SHA256Fingerprint": "8ECDE6884F3D87B1125BA31AC3FCB13D7016DE7F57CC904FE1CB97C6AE98196E",
+    "ParentSHA256Fingerprint": "",
+    "ValidFrom": "2015-05-26",
+    "ValidTo": "2038-01-17",
+    "AuthorityKeyIdentifier": "",
+    "SubjectKeyIdentifier": "hBjMhTTsvAyUlC4IWZzHshBOCgg=",
+    "TechnicallyConstrained": false
+   },
+   "AdditionalCertificateData": {
+    "TrustBitsForRootCert": "Server Authentication;Client Authentication;Document Signing;Secure Email;Encrypting File System;Time Stamping",
+    "EVOIDsForRootCert": "2.23.140.1.1",
+    "DerivedTrustBits": ""
+   },
+   "TrustInformation": {
+    "AppleEVEnabled": true,
+    "ExtendedValidationcppOIDs": "",
+    "MicrosoftEVSSLEnabled": true,
+    "GoogleChromeEVEnabled": false,
+    "EVSSLCapable": false
+   },
+   "PertainingToCertificatesIssued": {
+    "JSONArrayOfAllFullCRLURLs": "[\"http://crl.rootca1.amazontrust.com/rootca1.crl\"]",
+    "JSONArrayOfPartitionedCRLs": "",
+    "DVACMEDirectoryURLs": "",
+    "OVACMEDirectoryURLs": "",
+    "EVACMEDirectoryURLs": "",
+    "IVACMEDirectoryURLs": ""
+   },
+   "AuditorInformation": {
+    "AuditFirm": "BDO International Limited",
+    "AuditFirmLocation": "United States"
+   },
+   "AuditInformation": {
+    "AuditSameAsParent": false,
+    "StandardAudit": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=ac521beb-0497-4d0e-879e-84e68c22f8f3",
+    "StandardAuditType": "WebTrust",
+    "StandardAuditStatementDate": "2026-04-07",
+    "StandardAuditPeriodStartDate": "2025-01-16",
+    "StandardAuditPeriodEndDate": "2026-01-15",
+    "NetSecAudit": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f460b52c-0d95-4a89-87be-c80c66658868",
+    "NetSecAuditType": "WebTrust",
+    "NetSecAuditStatementDate": "2026-04-07",
+    "NetSecAuditPeriodStartDate": "2025-01-16",
+    "NetSecAuditPeriodEndDate": "2026-01-15",
+    "TLSBRAudit": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=2b7a4fd7-be28-4dd3-93c2-18491f1ff5b3",
+    "TLSBRAuditType": "WebTrust",
+    "TLSBRAuditStatementDate": "2026-04-07",
+    "TLSBRAuditPeriodStartDate": "2025-01-16",
+    "TLSBRAuditPeriodEndDate": "2026-01-15",
+    "TLSEVGAudit": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bae8d562-52fd-4dfe-a9fb-d661c4c2dd0d",
+    "TLSEVGAuditType": "WebTrust",
+    "TLSEVGAuditStatementDate": "2026-04-07",
+    "TLSEVGAuditPeriodStartDate": "2025-01-16",
+    "TLSEVGAuditPeriodEndDate": "2026-01-15",
+    "CodeSigningAudit": "https://bugzilla.mozilla.org/attachment.cgi?id=9569893",
+    "CodeSigningAuditType": "WebTrust",
+    "CodeSigningAuditStatementDate": "2026-04-07",
+    "CodeSigningAuditPeriodStartDate": "2025-01-16",
+    "CodeSigningAuditPeriodEndDate": "2026-01-15",
+    "SMIMEAudit": "https://bugzilla.mozilla.org/attachment.cgi?id=9569890",
+    "SMIMEAuditType": "WebTrust",
+    "SMIMEAuditStatementDate": "2026-04-07",
+    "SMIMEAuditPeriodStartDate": "2025-01-16",
+    "SMIMEAuditPeriodEndDate": "2026-01-15",
+    "VMCAudit": "",
+    "VMCAuditType": "",
+    "VMCAuditStatementDate": null,
+    "VMCAuditPeriodStartDate": null,
+    "VMCAuditPeriodEndDate": null
+   },
+   "PolicyAndDocumentation": {
+    "PolicyDocumentation": "",
+    "CADocumentRepository": "https://www.amazontrust.com/repository/",
+    "CPSameAsParent": false,
+    "CPSSameAsParent": false,
+    "CPCPSSameAsParent": false,
+    "MDAsciiDocCPCPSSameAsParent": false
+   },
+   "NonAuditDocumentInformation": [
+    {
+     "DocumentLink": "https://www.amazontrust.com/repository/ats-cp-cps-2.7.pdf",
+     "DocumentType": "CP/CPS",
+     "DocumentEffectiveDate": "2026-08-19"
+    }
+   ],
+   "TestWebsites": {
+    "Valid": "https://good.sca1a.amazontrust.com/",
+    "Expired": "https://expired.sca1a.amazontrust.com/",
+    "Revoked": "https://revoked.sca1a.amazontrust.com/"
+   },
+   "Capabilities": {
+    "TLSCapable": true,
+    "TLSEVCapable": true,
+    "CodeSigningCapable": false,
+    "SMIMECapable": true
+   }
+  },
+  {
+   "CertificateInformation": {
+    "CAOwner": "Amazon Trust Services",
+    "CertificateName": "Amazon Root CA 1",
+    "CertificateRecordType": "Intermediate Certificate",
+    "ParentCertificateName": "Starfield Services Root Certificate Authority - G2",
+    "SubordinateCAOwner": "",
+    "CCADBUniqueID": "A000828",
+    "ParentCCADBUniqueID": "A000195",
+    "Country": "United States of America"
+   },
+   "RootStoreStatus": {
+    "AppleStatus": "Trusted",
+    "ChromeStatus": "Trusted",
+    "MicrosoftStatus": "Trusted",
+    "MozillaStatus": "Trusted",
+    "StatusOfRootCert": "Apple: Included; Google Chrome: Removed; Microsoft: Included; Mozilla: Included"
+   },
+   "RevocationInformation": {
+    "RevocationStatus": "Not Revoked"
+   },
+   "CertificateData": {
+    "SHA256Fingerprint": "87DCD4DC74640A322CD205552506D1BE64F12596258096544986B4850BC72706",
+    "ParentSHA256Fingerprint": "568D6905A2C88708A4B3025190EDCFEDB1974A606A13C6E5290FCB2AE63EDAB5",
+    "ValidFrom": "2015-05-25",
+    "ValidTo": "2037-12-31",
+    "AuthorityKeyIdentifier": "nF8A36oB1zArOIiiuG1KnPIRkYM=",
+    "SubjectKeyIdentifier": "hBjMhTTsvAyUlC4IWZzHshBOCgg=",
+    "TechnicallyConstrained": false
+   },
+   "AdditionalCertificateData": {
+    "TrustBitsForRootCert": "",
+    "EVOIDsForRootCert": "",
+    "DerivedTrustBits": "Client Authentication;Code Signing;Document Signing;Encrypting File System;IP Security Tunnel Termination;IP Security User;Secure Email;Server Authentication;Time Stamping"
+   },
+   "TrustInformation": {
+    "AppleEVEnabled": false,
+    "ExtendedValidationcppOIDs": "",
+    "MicrosoftEVSSLEnabled": false,
+    "GoogleChromeEVEnabled": false,
+    "EVSSLCapable": true
+   },
+   "PertainingToCertificatesIssued": {
+    "JSONArrayOfAllFullCRLURLs": "[\"http://crl.rootca1.amazontrust.com/rootca1.crl\"]",
+    "JSONArrayOfPartitionedCRLs": "",
+    "DVACMEDirectoryURLs": "",
+    "OVACMEDirectoryURLs": "",
+    "EVACMEDirectoryURLs": "",
+    "IVACMEDirectoryURLs": ""
+   },
+   "AuditorInformation": {
+    "AuditFirm": "",
+    "AuditFirmLocation": ""
+   },
+   "AuditInformation": {
+    "AuditSameAsParent": true,
+    "StandardAudit": "",
+    "StandardAuditType": "",
+    "StandardAuditStatementDate": null,
+    "StandardAuditPeriodStartDate": null,
+    "StandardAuditPeriodEndDate": null,
+    "NetSecAudit": "",
+    "NetSecAuditType": "",
+    "NetSecAuditStatementDate": null,
+    "NetSecAuditPeriodStartDate": null,
+    "NetSecAuditPeriodEndDate": null,
+    "TLSBRAudit": "",
+    "TLSBRAuditType": "",
+    "TLSBRAuditStatementDate": null,
+    "TLSBRAuditPeriodStartDate": null,
+    "TLSBRAuditPeriodEndDate": null,
+    "TLSEVGAudit": "",
+    "TLSEVGAuditType": "",
+    "TLSEVGAuditStatementDate": null,
+    "TLSEVGAuditPeriodStartDate": null,
+    "TLSEVGAuditPeriodEndDate": null,
+    "CodeSigningAudit": "",
+    "CodeSigningAuditType": "",
+    "CodeSigningAuditStatementDate": null,
+    "CodeSigningAuditPeriodStartDate": null,
+    "CodeSigningAuditPeriodEndDate": null,
+    "SMIMEAudit": "",
+    "SMIMEAuditType": "",
+    "SMIMEAuditStatementDate": null,
+    "SMIMEAuditPeriodStartDate": null,
+    "SMIMEAuditPeriodEndDate": null,
+    "VMCAudit": "",
+    "VMCAuditType": "",
+    "VMCAuditStatementDate": null,
+    "VMCAuditPeriodStartDate": null,
+    "VMCAuditPeriodEndDate": null
+   },
+   "PolicyAndDocumentation": {
+    "PolicyDocumentation": "",
+    "CADocumentRepository": "",
+    "CPSameAsParent": false,
+    "CPSSameAsParent": false,
+    "CPCPSSameAsParent": true,
+    "MDAsciiDocCPCPSSameAsParent": false
+   },
+   "NonAuditDocumentInformation": [],
+   "TestWebsites": {
+    "Valid": "",
+    "Expired": "",
+    "Revoked": ""
+   },
+   "Capabilities": {
+    "TLSCapable": true,
+    "TLSEVCapable": true,
+    "CodeSigningCapable": false,
+    "SMIMECapable": true
+   }
+  }
+ ]
+}

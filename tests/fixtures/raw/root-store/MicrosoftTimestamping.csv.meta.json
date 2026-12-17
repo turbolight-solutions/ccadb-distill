@@ -1,0 +1,9 @@
+{
+  "url": "https://ccadb.my.salesforce-sites.com/ccadb/Report?Name=MicrosoftTimestampingCSV",
+  "method": "GET",
+  "fetched_at": "2026-12-07T06:23:41Z",
+  "status": 200,
+  "content_type": "text/csv; charset=UTF-8",
+  "size": 5869,
+  "sha256": "0d7d89ab1fb10a77a0bf8c0821840705f561e34fdb6e248cde8225a3aa40637a"
+}

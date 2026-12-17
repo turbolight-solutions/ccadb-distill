@@ -1,0 +1,507 @@
+{
+ "Status": "Success",
+ "Message": "",
+ "Meta": {
+  "Date/Time": "2026-12-07T06:23:41Z",
+  "Pagination": {
+   "TotalRecords": 9,
+   "TotalPages": 2,
+   "MaxPageSize": 5,
+   "CurrentPageSize": 4,
+   "CurrentPageNumber": 2,
+   "NextPageNumber": 0
+  }
+ },
+ "Filters": {
+  "NotBeforeYear": null,
+  "NotBeforeDecade": 2010,
+  "PageNumber": 2,
+  "RequestedFieldSets": [
+   "AdditionalCertificateData",
+   "TrustInformation",
+   "PertainingToCertificatesIssued",
+   "AuditorInformation",
+   "AuditInformation",
+   "PolicyAndDocumentation",
+   "NonAuditDocumentInformation",
+   "TestWebsites",
+   "Capabilities"
+  ]
+ },
+ "Data": [
+  {
+   "CertificateInformation": {
+    "CAOwner": "Agence Nationale de Certification Electronique",
+    "CertificateName": "TunTrust Root CA",
+    "CertificateRecordType": "Root Certificate",
+    "ParentCertificateName": "Agence Nationale de Certification Electronique",
+    "SubordinateCAOwner": "",
+    "CCADBUniqueID": "A006586",
+    "ParentCCADBUniqueID": "A000785",
+    "Country": "Tunisia"
+   },
+   "RootStoreStatus": {
+    "AppleStatus": "Not Included",
+    "ChromeStatus": "Included",
+    "MicrosoftStatus": "Included",
+    "MozillaStatus": "Included",
+    "StatusOfRootCert": "Apple: Not Included; Google Chrome: Included; Microsoft: Included; Mozilla: Included"
+   },
+   "RevocationInformation": {
+    "RevocationStatus": ""
+   },
+   "CertificateData": {
+    "SHA256Fingerprint": "2E44102AB58CB85419451C8E19D9ACF3662CAFBC614B6A53960A30F7D0E2EB41",
+    "ParentSHA256Fingerprint": "",
+    "ValidFrom": "2019-04-26",
+    "ValidTo": "2044-04-26",
+    "AuthorityKeyIdentifier": "BpqbH1N98fWkyNOGPqFzWbT3RCE=",
+    "SubjectKeyIdentifier": "BpqbH1N98fWkyNOGPqFzWbT3RCE=",
+    "TechnicallyConstrained": false
+   },
+   "AdditionalCertificateData": {
+    "TrustBitsForRootCert": "Server Authentication;Client Authentication",
+    "EVOIDsForRootCert": "",
+    "DerivedTrustBits": ""
+   },
+   "TrustInformation": {
+    "AppleEVEnabled": false,
+    "ExtendedValidationcppOIDs": "",
+    "MicrosoftEVSSLEnabled": false,
+    "GoogleChromeEVEnabled": false,
+    "EVSSLCapable": false
+   },
+   "PertainingToCertificatesIssued": {
+    "JSONArrayOfAllFullCRLURLs": "[\"http://crl.tuntrust.tn/tntrustrootca.crl\"]",
+    "JSONArrayOfPartitionedCRLs": "",
+    "DVACMEDirectoryURLs": "",
+    "OVACMEDirectoryURLs": "",
+    "EVACMEDirectoryURLs": "",
+    "IVACMEDirectoryURLs": ""
+   },
+   "AuditorInformation": {
+    "AuditFirm": "Deloitte",
+    "AuditFirmLocation": "Canada"
+   },
+   "AuditInformation": {
+    "AuditSameAsParent": false,
+    "StandardAudit": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=10c9aaa5-2243-4b4e-bfd6-1dfb0e31bfa4",
+    "StandardAuditType": "WebTrust",
+    "StandardAuditStatementDate": "2025-12-16",
+    "StandardAuditPeriodStartDate": "2024-10-01",
+    "StandardAuditPeriodEndDate": "2025-09-30",
+    "NetSecAudit": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=8b44a0d5-1743-4e8a-9d08-b62822db43f4",
+    "NetSecAuditType": "WebTrust",
+    "NetSecAuditStatementDate": "2025-12-16",
+    "NetSecAuditPeriodStartDate": "2024-10-01",
+    "NetSecAuditPeriodEndDate": "2025-09-30",
+    "TLSBRAudit": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=7c757fe6-be2f-414e-abf0-9ae66def610a",
+    "TLSBRAuditType": "WebTrust",
+    "TLSBRAuditStatementDate": "2025-12-16",
+    "TLSBRAuditPeriodStartDate": "2024-10-01",
+    "TLSBRAuditPeriodEndDate": "2025-09-30",
+    "TLSEVGAudit": "",
+    "TLSEVGAuditType": "",
+    "TLSEVGAuditStatementDate": null,
+    "TLSEVGAuditPeriodStartDate": null,
+    "TLSEVGAuditPeriodEndDate": null,
+    "CodeSigningAudit": "",
+    "CodeSigningAuditType": "",
+    "CodeSigningAuditStatementDate": null,
+    "CodeSigningAuditPeriodStartDate": null,
+    "CodeSigningAuditPeriodEndDate": null,
+    "SMIMEAudit": "",
+    "SMIMEAuditType": "",
+    "SMIMEAuditStatementDate": null,
+    "SMIMEAuditPeriodStartDate": null,
+    "SMIMEAuditPeriodEndDate": null,
+    "VMCAudit": "",
+    "VMCAuditType": "",
+    "VMCAuditStatementDate": null,
+    "VMCAuditPeriodStartDate": null,
+    "VMCAuditPeriodEndDate": null
+   },
+   "PolicyAndDocumentation": {
+    "PolicyDocumentation": "",
+    "CADocumentRepository": "https://www.tuntrust.tn/repository",
+    "CPSameAsParent": false,
+    "CPSSameAsParent": false,
+    "CPCPSSameAsParent": false,
+    "MDAsciiDocCPCPSSameAsParent": false
+   },
+   "NonAuditDocumentInformation": [
+    {
+     "DocumentLink": "https://www.tuntrust.tn/sites/default/files/Ressources/CPCPS-TunTrustPKI-06.1.5.pdf",
+     "DocumentType": "CP/CPS",
+     "DocumentEffectiveDate": "2026-11-13"
+    },
+    {
+     "DocumentLink": "https://www.tuntrust.tn/sites/default/files/Ressources/CPCPS-TunTrustPKI-Markdown-v6.1.5.md",
+     "DocumentType": "MD/AsciiDoc CP/CPS",
+     "DocumentEffectiveDate": "2026-11-13"
+    },
+    {
+     "DocumentLink": "https://www.tuntrust.tn/sites/default/files/Ressources/CPCPS-TunTrustPKI.pdf",
+     "DocumentType": "CP/CPS",
+     "DocumentEffectiveDate": "2026-07-15"
+    }
+   ],
+   "TestWebsites": {
+    "Valid": "https://validovssl.tuntrust.tn",
+    "Expired": "https://expiredovssl.tuntrust.tn",
+    "Revoked": "https://revokedovssl.tuntrust.tn"
+   },
+   "Capabilities": {
+    "TLSCapable": true,
+    "TLSEVCapable": false,
+    "CodeSigningCapable": false,
+    "SMIMECapable": false
+   }
+  },
+  {
+   "CertificateInformation": {
+    "CAOwner": "Agence Nationale de Certification Electronique",
+    "CertificateName": "TunTrust Qualified CA",
+    "CertificateRecordType": "Intermediate Certificate",
+    "ParentCertificateName": "TunTrust Root CA",
+    "SubordinateCAOwner": "",
+    "CCADBUniqueID": "A007931",
+    "ParentCCADBUniqueID": "A006586",
+    "Country": "Tunisia"
+   },
+   "RootStoreStatus": {
+    "AppleStatus": "Not Trusted",
+    "ChromeStatus": "Not Trusted",
+    "MicrosoftStatus": "Not Trusted",
+    "MozillaStatus": "Not Trusted",
+    "StatusOfRootCert": "Apple: Not Included; Google Chrome: Included; Microsoft: Included; Mozilla: Included"
+   },
+   "RevocationInformation": {
+    "RevocationStatus": "Revoked"
+   },
+   "CertificateData": {
+    "SHA256Fingerprint": "21C266BC3D023249F9F73ECFF03BF15234270D425FE36C8180F623C712DFE28E",
+    "ParentSHA256Fingerprint": "2E44102AB58CB85419451C8E19D9ACF3662CAFBC614B6A53960A30F7D0E2EB41",
+    "ValidFrom": "2019-04-26",
+    "ValidTo": "2039-04-26",
+    "AuthorityKeyIdentifier": "BpqbH1N98fWkyNOGPqFzWbT3RCE=",
+    "SubjectKeyIdentifier": "KGxyX7CJEJyOENYwlp6P/PufdDY=",
+    "TechnicallyConstrained": false
+   },
+   "AdditionalCertificateData": {
+    "TrustBitsForRootCert": "",
+    "EVOIDsForRootCert": "",
+    "DerivedTrustBits": ""
+   },
+   "TrustInformation": {
+    "AppleEVEnabled": false,
+    "ExtendedValidationcppOIDs": "",
+    "MicrosoftEVSSLEnabled": false,
+    "GoogleChromeEVEnabled": false,
+    "EVSSLCapable": false
+   },
+   "PertainingToCertificatesIssued": {
+    "JSONArrayOfAllFullCRLURLs": "[\"http://crl.tuntrust.tn/tuntrustqualifiedca.crl\"]",
+    "JSONArrayOfPartitionedCRLs": "",
+    "DVACMEDirectoryURLs": "",
+    "OVACMEDirectoryURLs": "",
+    "EVACMEDirectoryURLs": "",
+    "IVACMEDirectoryURLs": ""
+   },
+   "AuditorInformation": {
+    "AuditFirm": "",
+    "AuditFirmLocation": ""
+   },
+   "AuditInformation": {
+    "AuditSameAsParent": true,
+    "StandardAudit": "",
+    "StandardAuditType": "",
+    "StandardAuditStatementDate": null,
+    "StandardAuditPeriodStartDate": null,
+    "StandardAuditPeriodEndDate": null,
+    "NetSecAudit": "",
+    "NetSecAuditType": "",
+    "NetSecAuditStatementDate": null,
+    "NetSecAuditPeriodStartDate": null,
+    "NetSecAuditPeriodEndDate": null,
+    "TLSBRAudit": "",
+    "TLSBRAuditType": "",
+    "TLSBRAuditStatementDate": null,
+    "TLSBRAuditPeriodStartDate": null,
+    "TLSBRAuditPeriodEndDate": null,
+    "TLSEVGAudit": "",
+    "TLSEVGAuditType": "",
+    "TLSEVGAuditStatementDate": null,
+    "TLSEVGAuditPeriodStartDate": null,
+    "TLSEVGAuditPeriodEndDate": null,
+    "CodeSigningAudit": "",
+    "CodeSigningAuditType": "",
+    "CodeSigningAuditStatementDate": null,
+    "CodeSigningAuditPeriodStartDate": null,
+    "CodeSigningAuditPeriodEndDate": null,
+    "SMIMEAudit": "",
+    "SMIMEAuditType": "",
+    "SMIMEAuditStatementDate": null,
+    "SMIMEAuditPeriodStartDate": null,
+    "SMIMEAuditPeriodEndDate": null,
+    "VMCAudit": "",
+    "VMCAuditType": "",
+    "VMCAuditStatementDate": null,
+    "VMCAuditPeriodStartDate": null,
+    "VMCAuditPeriodEndDate": null
+   },
+   "PolicyAndDocumentation": {
+    "PolicyDocumentation": "",
+    "CADocumentRepository": "",
+    "CPSameAsParent": true,
+    "CPSSameAsParent": true,
+    "CPCPSSameAsParent": true,
+    "MDAsciiDocCPCPSSameAsParent": false
+   },
+   "NonAuditDocumentInformation": [],
+   "TestWebsites": {
+    "Valid": "",
+    "Expired": "",
+    "Revoked": ""
+   },
+   "Capabilities": {
+    "TLSCapable": false,
+    "TLSEVCapable": false,
+    "CodeSigningCapable": false,
+    "SMIMECapable": false
+   }
+  },
+  {
+   "CertificateInformation": {
+    "CAOwner": "Agencia Notarial de Certificación (ANCERT)",
+    "CertificateName": "ANCERT Certificados CGN V2",
+    "CertificateRecordType": "Root Certificate",
+    "ParentCertificateName": "Agencia Notarial de Certificación (ANCERT)",
+    "SubordinateCAOwner": "",
+    "CCADBUniqueID": "A002465",
+    "ParentCCADBUniqueID": "A002554",
+    "Country": "Spain"
+   },
+   "RootStoreStatus": {
+    "AppleStatus": "Not Included",
+    "ChromeStatus": "Not Included",
+    "MicrosoftStatus": "NotBefore",
+    "MozillaStatus": "Not Included",
+    "StatusOfRootCert": "Apple: Not Included; Google Chrome: Not Included; Microsoft: NotBefore; Mozilla: Not Included"
+   },
+   "RevocationInformation": {
+    "RevocationStatus": ""
+   },
+   "CertificateData": {
+    "SHA256Fingerprint": "F4336BC2AC75950BECCF1C1F2F9DA6DDDAFD1F41161CA71F59C76889BD474033",
+    "ParentSHA256Fingerprint": "",
+    "ValidFrom": "2010-05-25",
+    "ValidTo": "2030-05-25",
+    "AuthorityKeyIdentifier": "BW7hoZruB6/O9bTTZT0EUOLQm0Q=",
+    "SubjectKeyIdentifier": "BW7hoZruB6/O9bTTZT0EUOLQm0Q=",
+    "TechnicallyConstrained": false
+   },
+   "AdditionalCertificateData": {
+    "TrustBitsForRootCert": "",
+    "EVOIDsForRootCert": "",
+    "DerivedTrustBits": ""
+   },
+   "TrustInformation": {
+    "AppleEVEnabled": false,
+    "ExtendedValidationcppOIDs": "",
+    "MicrosoftEVSSLEnabled": false,
+    "GoogleChromeEVEnabled": false,
+    "EVSSLCapable": false
+   },
+   "PertainingToCertificatesIssued": {
+    "JSONArrayOfAllFullCRLURLs": "[\"http://www.ancert.com/crl/ANCERTCGN_V2.crl\"]",
+    "JSONArrayOfPartitionedCRLs": "",
+    "DVACMEDirectoryURLs": "",
+    "OVACMEDirectoryURLs": "",
+    "EVACMEDirectoryURLs": "",
+    "IVACMEDirectoryURLs": ""
+   },
+   "AuditorInformation": {
+    "AuditFirm": "Ernst & Young, LLP",
+    "AuditFirmLocation": "Spain"
+   },
+   "AuditInformation": {
+    "AuditSameAsParent": false,
+    "StandardAudit": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=fc669bc9-3a97-4641-ba52-25d6d454352a",
+    "StandardAuditType": "WebTrust",
+    "StandardAuditStatementDate": "2023-06-30",
+    "StandardAuditPeriodStartDate": "2022-05-20",
+    "StandardAuditPeriodEndDate": "2023-05-19",
+    "NetSecAudit": "",
+    "NetSecAuditType": "",
+    "NetSecAuditStatementDate": null,
+    "NetSecAuditPeriodStartDate": null,
+    "NetSecAuditPeriodEndDate": null,
+    "TLSBRAudit": "",
+    "TLSBRAuditType": "",
+    "TLSBRAuditStatementDate": null,
+    "TLSBRAuditPeriodStartDate": null,
+    "TLSBRAuditPeriodEndDate": null,
+    "TLSEVGAudit": "",
+    "TLSEVGAuditType": "",
+    "TLSEVGAuditStatementDate": null,
+    "TLSEVGAuditPeriodStartDate": null,
+    "TLSEVGAuditPeriodEndDate": null,
+    "CodeSigningAudit": "",
+    "CodeSigningAuditType": "",
+    "CodeSigningAuditStatementDate": null,
+    "CodeSigningAuditPeriodStartDate": null,
+    "CodeSigningAuditPeriodEndDate": null,
+    "SMIMEAudit": "",
+    "SMIMEAuditType": "",
+    "SMIMEAuditStatementDate": null,
+    "SMIMEAuditPeriodStartDate": null,
+    "SMIMEAuditPeriodEndDate": null,
+    "VMCAudit": "",
+    "VMCAuditType": "",
+    "VMCAuditStatementDate": null,
+    "VMCAuditPeriodStartDate": null,
+    "VMCAuditPeriodEndDate": null
+   },
+   "PolicyAndDocumentation": {
+    "PolicyDocumentation": "",
+    "CADocumentRepository": "http://www.ancert.com/en",
+    "CPSameAsParent": false,
+    "CPSSameAsParent": false,
+    "CPCPSSameAsParent": false,
+    "MDAsciiDocCPCPSSameAsParent": false
+   },
+   "NonAuditDocumentInformation": [
+    {
+     "DocumentLink": "http://www.ancert.com/pki/v2/docs/dpc/EN/DPC_CGN_V2_EN.pdf",
+     "DocumentType": "CP/CPS",
+     "DocumentEffectiveDate": "2023-09-18"
+    }
+   ],
+   "TestWebsites": {
+    "Valid": "",
+    "Expired": "",
+    "Revoked": ""
+   },
+   "Capabilities": {
+    "TLSCapable": false,
+    "TLSEVCapable": false,
+    "CodeSigningCapable": false,
+    "SMIMECapable": false
+   }
+  },
+  {
+   "CertificateInformation": {
+    "CAOwner": "AC Camerfirma, S.A.",
+    "CertificateName": "AC CAMERFIRMA - 2016",
+    "CertificateRecordType": "Intermediate Certificate",
+    "ParentCertificateName": "GLOBAL CHAMBERSIGN ROOT - 2016",
+    "SubordinateCAOwner": "",
+    "CCADBUniqueID": "A004309",
+    "ParentCCADBUniqueID": "A004010",
+    "Country": "Spain"
+   },
+   "RootStoreStatus": {
+    "AppleStatus": "Not Trusted",
+    "ChromeStatus": "Not Trusted",
+    "MicrosoftStatus": "Not Trusted",
+    "MozillaStatus": "Not Trusted",
+    "StatusOfRootCert": "Apple: Not Included; Google Chrome: Not Included; Microsoft: Included; Mozilla: Not Included"
+   },
+   "RevocationInformation": {
+    "RevocationStatus": "Revoked"
+   },
+   "CertificateData": {
+    "SHA256Fingerprint": "371C57982CF543FBF9041EDC348A2E0ACDCDE4B6EC25EC242BAC84F01DAB181C",
+    "ParentSHA256Fingerprint": "C1D80CE474A51128B77E794A98AA2D62A0225DA3F419E5C7ED73DFBF660E7109",
+    "ValidFrom": "2016-04-14",
+    "ValidTo": "2040-03-09",
+    "AuthorityKeyIdentifier": "6JvNfoZim3pNjACXOYXPHHiQcDo=",
+    "SubjectKeyIdentifier": "0oSXRE3ZiO58Jb9SgLMpSJuLGIQ=",
+    "TechnicallyConstrained": false
+   },
+   "AdditionalCertificateData": {
+    "TrustBitsForRootCert": "",
+    "EVOIDsForRootCert": "",
+    "DerivedTrustBits": ""
+   },
+   "TrustInformation": {
+    "AppleEVEnabled": false,
+    "ExtendedValidationcppOIDs": "",
+    "MicrosoftEVSSLEnabled": false,
+    "GoogleChromeEVEnabled": false,
+    "EVSSLCapable": false
+   },
+   "PertainingToCertificatesIssued": {
+    "JSONArrayOfAllFullCRLURLs": "",
+    "JSONArrayOfPartitionedCRLs": "",
+    "DVACMEDirectoryURLs": "",
+    "OVACMEDirectoryURLs": "",
+    "EVACMEDirectoryURLs": "",
+    "IVACMEDirectoryURLs": ""
+   },
+   "AuditorInformation": {
+    "AuditFirm": "",
+    "AuditFirmLocation": ""
+   },
+   "AuditInformation": {
+    "AuditSameAsParent": true,
+    "StandardAudit": "",
+    "StandardAuditType": "",
+    "StandardAuditStatementDate": null,
+    "StandardAuditPeriodStartDate": null,
+    "StandardAuditPeriodEndDate": null,
+    "NetSecAudit": "",
+    "NetSecAuditType": "",
+    "NetSecAuditStatementDate": null,
+    "NetSecAuditPeriodStartDate": null,
+    "NetSecAuditPeriodEndDate": null,
+    "TLSBRAudit": "",
+    "TLSBRAuditType": "",
+    "TLSBRAuditStatementDate": null,
+    "TLSBRAuditPeriodStartDate": null,
+    "TLSBRAuditPeriodEndDate": null,
+    "TLSEVGAudit": "",
+    "TLSEVGAuditType": "",
+    "TLSEVGAuditStatementDate": null,
+    "TLSEVGAuditPeriodStartDate": null,
+    "TLSEVGAuditPeriodEndDate": null,
+    "CodeSigningAudit": "",
+    "CodeSigningAuditType": "",
+    "CodeSigningAuditStatementDate": null,
+    "CodeSigningAuditPeriodStartDate": null,
+    "CodeSigningAuditPeriodEndDate": null,
+    "SMIMEAudit": "",
+    "SMIMEAuditType": "",
+    "SMIMEAuditStatementDate": null,
+    "SMIMEAuditPeriodStartDate": null,
+    "SMIMEAuditPeriodEndDate": null,
+    "VMCAudit": "",
+    "VMCAuditType": "",
+    "VMCAuditStatementDate": null,
+    "VMCAuditPeriodStartDate": null,
+    "VMCAuditPeriodEndDate": null
+   },
+   "PolicyAndDocumentation": {
+    "PolicyDocumentation": "",
+    "CADocumentRepository": "",
+    "CPSameAsParent": true,
+    "CPSSameAsParent": true,
+    "CPCPSSameAsParent": true,
+    "MDAsciiDocCPCPSSameAsParent": false
+   },
+   "NonAuditDocumentInformation": [],
+   "TestWebsites": {
+    "Valid": "",
+    "Expired": "",
+    "Revoked": ""
+   },
+   "Capabilities": {
+    "TLSCapable": false,
+    "TLSEVCapable": false,
+    "CodeSigningCapable": false,
+    "SMIMECapable": false
+   }
+  }
+ ]
+}

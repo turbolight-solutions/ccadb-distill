@@ -1,0 +1,9 @@
+{
+  "url": "https://ccadb.my.salesforce-sites.com/ccadb/AllIncludedRootCertsCSV",
+  "method": "GET",
+  "fetched_at": "2026-12-07T06:23:41Z",
+  "status": 200,
+  "content_type": "text/csv; charset=UTF-8",
+  "size": 2019,
+  "sha256": "0a8a44d440c422573d3929862131087e60312e1eba92ca24839a39c758b37493"
+}
