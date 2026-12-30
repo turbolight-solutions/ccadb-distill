@@ -10,6 +10,7 @@ use crate::http::{HttpClient, HttpConfig};
 use crate::model::V5Record;
 use crate::options::{ApiMode, RecordsMode};
 use crate::sources::api::ApiSource;
+use crate::sources::inclusion::InclusionSource;
 use crate::sources::pem::PemSource;
 use crate::sources::root_store::RootStoreSource;
 use crate::sources::trust_bits::TrustBitsSource;
@@ -152,6 +153,10 @@ pub async fn fetch(options: &FetchOptions) -> anyhow::Result<FetchSummary> {
             .await
             .with_context(|| format!("root store report {}", source.report.name()))?;
     }
+    fetcher
+        .fetch(&InclusionSource)
+        .await
+        .context("inclusion request report")?;
 
     summary.save(&options.raw_dir)?;
     Ok(summary)

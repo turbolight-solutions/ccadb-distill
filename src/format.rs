@@ -17,6 +17,8 @@ pub enum FormatError {
     Date(String),
     #[error("unrecognised Unix timestamp {0:?}")]
     Timestamp(String),
+    #[error("expected true or false, found {0:?}")]
+    Boolean(String),
 }
 
 pub fn date(date: Date) -> String {
@@ -69,6 +71,14 @@ pub fn boolean(value: bool) -> &'static str {
     if value { "True" } else { "False" }
 }
 
+pub fn parse_boolean(value: &str) -> Result<bool, FormatError> {
+    match value.trim() {
+        "true" => Ok(true),
+        "false" => Ok(false),
+        other => Err(FormatError::Boolean(other.to_owned())),
+    }
+}
+
 pub fn sorted_list<'a>(items: impl IntoIterator<Item = &'a str>) -> String {
     let mut items: Vec<&str> = items
         .into_iter()
@@ -80,8 +90,15 @@ pub fn sorted_list<'a>(items: impl IntoIterator<Item = &'a str>) -> String {
     items.join(LIST_SEPARATOR)
 }
 
+pub fn list_items(value: &str) -> impl Iterator<Item = &str> {
+    value
+        .split(LIST_SEPARATOR)
+        .map(str::trim)
+        .filter(|item| !item.is_empty())
+}
+
 pub fn normalise_list(value: &str) -> String {
-    sorted_list(value.split(';'))
+    sorted_list(list_items(value))
 }
 
 pub fn text(value: &str) -> String {
@@ -120,6 +137,14 @@ mod tests {
             "2026-09-30T23:59:59Z"
         );
         assert!(unix_seconds_to_iso("soon").is_err());
+    }
+
+    #[test]
+    fn booleans_are_checked() {
+        assert!(parse_boolean("true").unwrap());
+        assert!(!parse_boolean("false").unwrap());
+        assert!(parse_boolean("").is_err());
+        assert!(parse_boolean("yes").is_err());
     }
 
     #[test]

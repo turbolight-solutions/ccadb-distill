@@ -14,6 +14,7 @@ use crate::previous::{CSV_FILE, Published};
 use crate::records::{self, MergedRecord};
 use crate::sources::Source;
 use crate::sources::api::{ApiRecords, ApiSource};
+use crate::sources::inclusion::InclusionSource;
 use crate::sources::pem::PemSource;
 use crate::sources::root_store::RootStoreSource;
 use crate::sources::trust_bits::TrustBitsSource;
@@ -130,6 +131,9 @@ pub fn build(
         .map(|source| source.parse(&raw))
         .collect::<Result<Vec<_>, _>>()
         .context("root store reports")?;
+    let inclusion = InclusionSource
+        .parse(&raw)
+        .context("inclusion request report")?;
     let previous = previous_dir.map(Published::load).transpose()?.flatten();
     let ev = ev_sources(records.api.as_ref(), previous.as_ref());
 
@@ -138,6 +142,7 @@ pub fn build(
         pems: &pems,
         trust_bits: &trust_bits,
         root_stores: &root_stores,
+        inclusion: &inclusion,
         ev: &ev,
     })?;
 
