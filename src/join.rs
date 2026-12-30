@@ -9,6 +9,7 @@ use crate::issuers::{self, Linkage};
 use crate::model::{Fingerprint, InvalidFingerprint, Program, RootStoreReport, V5Column, V5Record};
 use crate::previous::CarriedEv;
 use crate::records::{Anomaly, MergedRecord};
+use crate::sources::inclusion::InclusionRequests;
 use crate::sources::pem::PemSet;
 use crate::sources::root_store::{RootStoreData, RootStoreRow};
 use crate::sources::trust_bits::TrustBitsRow;
@@ -85,6 +86,7 @@ pub struct Inputs<'a> {
     pub pems: &'a PemSet,
     pub trust_bits: &'a BTreeMap<Fingerprint, TrustBitsRow>,
     pub root_stores: &'a [RootStoreData],
+    pub inclusion: &'a BTreeMap<Fingerprint, InclusionRequests>,
     pub ev: &'a EvSources,
 }
 
@@ -148,6 +150,7 @@ pub fn join(inputs: Inputs<'_>) -> Result<(Vec<Row>, JoinStats), InvalidFingerpr
                         .map(Vec::as_slice)
                         .unwrap_or_default(),
                 );
+                fill_inclusion(&mut row, inputs.inclusion);
             }
             fill_ev(&mut row, inputs.ev);
             row
@@ -307,6 +310,27 @@ fn fill_root_stores(row: &mut Row, reports: &[(RootStoreReport, &RootStoreRow)])
     }
 }
 
+fn fill_inclusion(row: &mut Row, inclusion: &BTreeMap<Fingerprint, InclusionRequests>) {
+    let requests = inclusion.get(&row.fingerprint);
+    for program in Program::ALL {
+        let requested = requests.is_some_and(|requests| requests.programs.contains(&program));
+        row.extra.insert(
+            Column::inclusion_requested(program),
+            format::boolean(requested).to_owned(),
+        );
+    }
+    if let Some(requests) = requests {
+        row.extra.insert(
+            Column::InclusionRequestUseCases,
+            format::sorted_list(requests.use_cases.iter().map(String::as_str)),
+        );
+        row.extra.insert(
+            Column::InclusionRequestCaseNumbers,
+            format::sorted_list(requests.case_numbers.iter().map(String::as_str)),
+        );
+    }
+}
+
 fn fill_ev(row: &mut Row, ev: &EvSources) {
     let Some(carried) = ev.for_record(row.record.record_id()) else {
         return;
@@ -435,6 +459,7 @@ mod tests {
             pems: &pems,
             trust_bits: &trust_bits,
             root_stores,
+            inclusion: &BTreeMap::new(),
             ev: &ev,
         })
         .unwrap()
@@ -451,6 +476,7 @@ mod tests {
             pems: &pems,
             trust_bits: &BTreeMap::new(),
             root_stores: &[],
+            inclusion: &BTreeMap::new(),
             ev: &EvSources::default(),
         })
         .unwrap()

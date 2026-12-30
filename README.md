@@ -40,7 +40,7 @@ A build is published only if it passes these checks:
 | --- | --- |
 | Format | CSV with a header row, UTF-8, `\n` line endings |
 | Rows | One row for each CCADB certificate record (about 10,500) |
-| Columns | 118 |
+| Columns | 124 |
 | Order | Sorted by `SHA-256 Fingerprint`, then `Salesforce Record ID` |
 | Dates | `YYYY-MM-DD` |
 | Timestamps | `YYYY-MM-DDTHH:MM:SSZ` (UTC) |
@@ -99,6 +99,27 @@ These columns are filled for **root certificates only**. They are empty for inte
 
 All values come from CCADB. An empty `Use Cases` column means that program's reports do not list
 the root.
+
+### Inclusion request columns
+
+These columns show which root programs a CA has asked to include the root. They are filled for
+**root certificates only**.
+
+| Column | Description |
+| --- | --- |
+| `Apple Inclusion Requested` | `True` if CCADB lists a request to Apple for this root. |
+| `Chrome Inclusion Requested` | `True` if CCADB lists a request to Chrome for this root. |
+| `Microsoft Inclusion Requested` | `True` if CCADB lists a request to Microsoft for this root. |
+| `Mozilla Inclusion Requested` | `True` if CCADB lists a request to Mozilla for this root. |
+| `Inclusion Request Use Cases` | The uses the CA intends for this root, for example `Client Authentication 1.3.6.1.5.5.7.3.2;Server Authentication (TLS) 1.3.6.1.5.5.7.3.1`. Empty if CCADB lists none. |
+| `Inclusion Request Case Numbers` | The CCADB case numbers of the requests, for example `00002207;00002651`. The zeros at the start are part of the number. |
+
+Keep in mind:
+
+- A request does not mean the root is new. Some roots with a request are already included.
+- To find roots that are waiting for a program, look for `True` here and `Not Included` in that
+  program's status column. For example, `Apple Inclusion Requested` and `Apple Status`.
+- If a root has more than one request, the columns combine them.
 
 ### Build columns
 

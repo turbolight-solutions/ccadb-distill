@@ -115,6 +115,19 @@ pub const TRUST_BITS_HEADER: [&str; 10] = [
     "SHA-256 Fingerprint",
 ];
 
+pub const INCLUSION_HEADER: [&str; 10] = [
+    "Subject",
+    "CA Owner",
+    "X.509 Certificate (PEM)",
+    "SHA-256 Fingerprint",
+    "Intended Use Case(s) Served",
+    "CCADB Inclusion Request Case #",
+    "Apple Requested?",
+    "Google Chrome Requested?",
+    "Microsoft Requested?",
+    "Mozilla Requested?",
+];
+
 pub const ROOT_STORE_COMMON_HEADER: [&str; 9] = [
     "CA Owner",
     "Certificate Name",

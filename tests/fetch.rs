@@ -253,7 +253,14 @@ async fn fetches_every_source_including_api_pages() {
     assert_eq!(summary.api, ApiOutcome::Succeeded);
 
     let fixture = fixture_raw();
-    for source in ["v5", "api", "pem", "trust-bits", "root-store"] {
+    for source in [
+        "v5",
+        "api",
+        "pem",
+        "trust-bits",
+        "root-store",
+        "inclusion-requests",
+    ] {
         let mut names: Vec<_> = fs::read_dir(fixture.join(source))
             .unwrap()
             .map(|e| e.unwrap().file_name().into_string().unwrap())

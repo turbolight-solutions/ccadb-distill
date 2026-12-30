@@ -13,6 +13,9 @@ use ccadb_distill::build::build;
 use ccadb_distill::validate::{GateFailure, check};
 use common::*;
 
+const ROOT_WITH_THREE_CASES: &str =
+    "1435F225C5D252D7A21948CC3CE62AECFA88001E3DD72D1CC3555100EB372F93";
+
 #[test]
 fn api_day_snapshot() {
     let out = tempfile::tempdir().unwrap();
@@ -32,7 +35,7 @@ fn api_day_rows_follow_the_join_rules() {
     let out = tempfile::tempdir().unwrap();
     let report = build(&fixture_raw(), out.path(), None).unwrap();
     let (header, rows) = read_csv(&out.path().join("ccadb-distill.csv"));
-    assert_eq!(header.len(), 118);
+    assert_eq!(header.len(), 124);
     assert_eq!(rows.len(), 13);
 
     let actalis = row_by_id(&header, &rows, "A000073");
@@ -232,6 +235,67 @@ fn failed_api_falls_back_to_v5() {
     assert!(notes.contains("| API | Failed (HTTP 503) |"));
     assert!(notes.ends_with("See README.md. This is not a trust store.\n"));
     assert!(!notes.contains("](../../"));
+}
+
+#[test]
+fn inclusion_requests_are_combined_across_cases() {
+    let (dir, raw) = fixture_copy();
+    let tuntrust = "2E44102AB58CB85419451C8E19D9ACF3662CAFBC614B6A53960A30F7D0E2EB41";
+    rewrite_body(&raw, "inclusion-requests/inclusion-requests.csv", |body| {
+        body.replace(ROOT_WITH_THREE_CASES, tuntrust)
+    });
+    let out = dir.path().join("out");
+    build(&raw, &out, None).unwrap();
+    let (header, rows) = read_csv(&out.join("ccadb-distill.csv"));
+    let requests = |id| {
+        let row = row_by_id(&header, &rows, id);
+        [
+            "Apple Inclusion Requested",
+            "Chrome Inclusion Requested",
+            "Microsoft Inclusion Requested",
+            "Mozilla Inclusion Requested",
+            "Inclusion Request Use Cases",
+            "Inclusion Request Case Numbers",
+        ]
+        .map(|name| column(&header, row, name))
+    };
+    assert_eq!(
+        requests("A006586"),
+        [
+            "True",
+            "True",
+            "False",
+            "True",
+            "Server Authentication (TLS) 1.3.6.1.5.5.7.3.1",
+            "00002207;00002651;00002753"
+        ]
+    );
+    assert_eq!(
+        requests("A000073"),
+        ["False", "False", "False", "False", "", ""]
+    );
+    assert_eq!(requests("A007931"), ["", "", "", "", "", ""]);
+}
+
+fn inclusion_error(rewrite: impl Fn(String) -> String) -> String {
+    let (dir, raw) = fixture_copy();
+    rewrite_body(&raw, "inclusion-requests/inclusion-requests.csv", rewrite);
+    let error = build(&raw, &dir.path().join("out"), None).unwrap_err();
+    format!("{error:#}")
+}
+
+#[test]
+fn unusable_inclusion_reports_fail_the_build() {
+    let header_only = inclusion_error(|body| body.lines().take(1).collect());
+    assert!(
+        header_only.contains("the report has no rows"),
+        "{header_only}"
+    );
+    let unknown_flag = inclusion_error(|body| body.replacen("\"true\"", "\"maybe\"", 1));
+    assert!(
+        unknown_flag.contains("expected true or false"),
+        "{unknown_flag}"
+    );
 }
 
 #[test]

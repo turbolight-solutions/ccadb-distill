@@ -30,12 +30,18 @@ pub enum Column {
     MozillaDistrustTlsAfter,
     MozillaDistrustSmimeAfter,
     MozillaAppliedConstraints,
+    AppleInclusionRequested,
+    ChromeInclusionRequested,
+    MicrosoftInclusionRequested,
+    MozillaInclusionRequested,
+    InclusionRequestUseCases,
+    InclusionRequestCaseNumbers,
     EvAsOf,
     Anomalies,
 }
 
 impl Column {
-    pub const ALL: [Column; 29] = [
+    pub const ALL: [Column; 35] = [
         Self::Pem,
         Self::PemSource,
         Self::RecordsWithSameFingerprint,
@@ -63,6 +69,12 @@ impl Column {
         Self::MozillaDistrustTlsAfter,
         Self::MozillaDistrustSmimeAfter,
         Self::MozillaAppliedConstraints,
+        Self::AppleInclusionRequested,
+        Self::ChromeInclusionRequested,
+        Self::MicrosoftInclusionRequested,
+        Self::MozillaInclusionRequested,
+        Self::InclusionRequestUseCases,
+        Self::InclusionRequestCaseNumbers,
         Self::EvAsOf,
         Self::Anomalies,
     ];
@@ -103,6 +115,12 @@ impl Column {
             Self::MozillaDistrustTlsAfter => "Mozilla Distrust TLS After",
             Self::MozillaDistrustSmimeAfter => "Mozilla Distrust S/MIME After",
             Self::MozillaAppliedConstraints => "Mozilla Applied Constraints",
+            Self::AppleInclusionRequested => "Apple Inclusion Requested",
+            Self::ChromeInclusionRequested => "Chrome Inclusion Requested",
+            Self::MicrosoftInclusionRequested => "Microsoft Inclusion Requested",
+            Self::MozillaInclusionRequested => "Mozilla Inclusion Requested",
+            Self::InclusionRequestUseCases => "Inclusion Request Use Cases",
+            Self::InclusionRequestCaseNumbers => "Inclusion Request Case Numbers",
             Self::EvAsOf => "EV As Of",
             Self::Anomalies => "Anomalies",
         }
@@ -114,6 +132,15 @@ impl Column {
             Program::Chrome => Self::ChromeUseCases,
             Program::Microsoft => Self::MicrosoftUseCases,
             Program::Mozilla => Self::MozillaUseCases,
+        }
+    }
+
+    pub fn inclusion_requested(program: Program) -> Self {
+        match program {
+            Program::Apple => Self::AppleInclusionRequested,
+            Program::Chrome => Self::ChromeInclusionRequested,
+            Program::Microsoft => Self::MicrosoftInclusionRequested,
+            Program::Mozilla => Self::MozillaInclusionRequested,
         }
     }
 }
@@ -136,6 +163,6 @@ mod tests {
         let header = output_header();
         let unique: BTreeSet<_> = header.iter().collect();
         assert_eq!(unique.len(), header.len());
-        assert_eq!(header.len(), 118);
+        assert_eq!(header.len(), 124);
     }
 }

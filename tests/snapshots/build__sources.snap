@@ -102,6 +102,7 @@ Every CCADB file downloaded for this build.
 | root-store/MicrosoftTimestamping.csv | GET https://ccadb.my.salesforce-sites.com/ccadb/Report?Name=MicrosoftTimestampingCSV | 2026-12-07T06:23:41Z | 200 | 5,869 | `0d7d89ab1fb10a77a0bf8c0821840705f561e34fdb6e248cde8225a3aa40637a` | 3 |
 | root-store/MozillaSMIME.csv | GET https://ccadb.my.salesforce-sites.com/ccadb/Report?Name=MozillaSMIMECSV | 2026-12-07T06:23:41Z | 200 | 2,554 | `5f4e059a95bb306f0fff22c610cf3a80275deac8813c373aa8ee99ce4540f56a` | 1 |
 | root-store/MozillaTLSServerAuthentication.csv | GET https://ccadb.my.salesforce-sites.com/ccadb/Report?Name=MozillaTLSServerAuthenticationCSV | 2026-12-07T06:23:41Z | 200 | 6,295 | `771b34e1030b1189a971e0652c7c7719fc7fe7ea841e4d0c434a59c5b7cc9d31` | 3 |
+| inclusion-requests/inclusion-requests.csv | GET https://ccadb.my.salesforce-sites.com/ccadb/RootCACertificatesInclusionReportCSV | 2026-12-07T06:23:41Z | 200 | 9,316 | `e31db7986921dd0241cb3caa03ca5b1c5e11c45fcc37b583c50048556580a02a` | 4 |
 
 ## Attribution
 

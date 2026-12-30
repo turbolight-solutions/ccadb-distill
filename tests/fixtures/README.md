@@ -12,6 +12,8 @@ all field sets). Rows were filtered, never edited:
 - `pem/`: each year report keeps only fixture fingerprints. `2013.csv` keeps none, so
   Actalis Authentication CA G2 (2013) has no PEM.
 - `trust-bits/` and `root-store/`: only the fixture roots' rows.
+- `inclusion-requests/`: 4 rows, downloaded on 2026-12-30. One root has three cases and one has a
+  single case with several use cases. Neither root is in the other fixtures.
 
 `certs/cca-india-2015-spl.pem` is the CCA India 2015 SPL root from CCADB. Its self-signature is valid
 but its PKCS#1 DigestInfo omits the NULL hash parameters, which exercises

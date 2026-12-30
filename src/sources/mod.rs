@@ -1,4 +1,5 @@
 pub mod api;
+pub mod inclusion;
 pub mod pem;
 pub mod root_store;
 pub mod trust_bits;
@@ -19,15 +20,17 @@ pub enum SourceId {
     Pem,
     TrustBits,
     RootStore,
+    Inclusion,
 }
 
 impl SourceId {
-    pub const ALL: [SourceId; 5] = [
+    pub const ALL: [SourceId; 6] = [
         Self::V5,
         Self::Api,
         Self::Pem,
         Self::TrustBits,
         Self::RootStore,
+        Self::Inclusion,
     ];
 
     pub fn as_str(self) -> &'static str {
@@ -37,6 +40,7 @@ impl SourceId {
             Self::Pem => "pem",
             Self::TrustBits => "trust-bits",
             Self::RootStore => "root-store",
+            Self::Inclusion => "inclusion-requests",
         }
     }
 }
@@ -155,6 +159,11 @@ pub enum SourceError {
         name: String,
         line: u64,
         expected: usize,
+    },
+    #[error("{source_id}/{name}: the report has no rows")]
+    NoRows {
+        source_id: &'static str,
+        name: String,
     },
     #[error("api/{name}: {message}")]
     Api { name: String, message: String },
